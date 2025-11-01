@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Admin — ProSite</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+  <div class="container">
+    <header class="header"><a class="brand" href="index.html"><div class="logo">PS</div><div><strong>ProSite</strong><div class="small">Admin</div></div></a>
+      <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a></nav>
+      <div style="display:flex;align-items:center;gap:8px"><button id="modeToggle" class="mode-toggle">Toggle</button><button id="mobileToggle" class="mobile-toggle">Menu</button></div>
+    </header>
+    <main>
+      <h1>Admin — Messages</h1>
+      <p class="small">Messages saved in the browser (localStorage) by the contact form are shown here. This is useful for demos. To collect real messages configure a form endpoint like FormSubmit or Netlify Forms.</p>
+      <div id="adminMessages" style="margin-top:12px"></div>
+      <div style="margin-top:12px" class="small">To clear saved messages, open DevTools → Application → Local Storage → remove key <code>prosite:messages</code>.</div>
+    </main>
+  </div>
+<script src="assets/js/main.js"></script></body></html>

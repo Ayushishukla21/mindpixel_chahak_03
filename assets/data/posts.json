@@ -1,0 +1,16 @@
+[
+  {
+    "id": "getting-started",
+    "title": "Getting started with ProSite",
+    "date": "2025-11-01",
+    "excerpt": "How to use the ProSite demo and export slide decks.",
+    "html": "<p>This post walks through using the demo and customizing your site.</p>"
+  },
+  {
+    "id": "design-tips",
+    "title": "Designing clean slides",
+    "date": "2025-10-20",
+    "excerpt": "Principles for better presentations.",
+    "html": "<p>Keep slides simple, use visuals, limit text.</p>"
+  }
+]

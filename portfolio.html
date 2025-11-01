@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Portfolio — ProSite</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="index.html"><div class="logo">PS</div><div><strong>ProSite</strong><div class="small">Portfolio</div></div></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button id="modeToggle" class="mode-toggle">Toggle</button>
+        <button id="mobileToggle" class="mobile-toggle">Menu</button>
+      </div>
+    </header>
+
+    <main>
+      <h1>Portfolio</h1>
+      <p class="small">Click a project to preview</p>
+      <div class="grid" style="margin-top:12px">
+        <div class="thumb" data-title="Marketing Site" data-desc="Landing page built for product launch"><img src="assets/img/portfolio1.jpg" alt=""></div>
+        <div class="thumb" data-title="Dashboard UI" data-desc="Analytics and charts"><img src="assets/img/portfolio2.jpg" alt=""></div>
+        <div class="thumb" data-title="Presentation" data-desc="Standalone slide deck export"><img src="assets/img/portfolio3.jpg" alt=""></div>
+        <div class="thumb" data-title="Mobile App" data-desc="App UX and onboarding screens"><img src="assets/img/portfolio4.jpg" alt=""></div>
+        <div class="thumb" data-title="Brand Kit" data-desc="Branding and identity design"><img src="assets/img/portfolio5.jpg" alt=""></div>
+        <div class="thumb" data-title="Ecommerce" data-desc="Shopfront and checkout flow"><img src="assets/img/portfolio6.jpg" alt=""></div>
+      </div>
+    </main>
+  </div>
+  <div id="portfolioModal" style="display:none;position:fixed;inset:0;align-items:center;justify-content:center;padding:20px;background:rgba(2,6,23,0.6)"><div style="max-width:900px;width:100%"><div style="background:var(--card);padding:18px;border-radius:12px;position:relative"><button class="close" style="position:absolute;right:12px;top:12px;background:transparent;border:0;color:var(--muted)">✕</button><div id="modalContent"></div></div></div></div>
+<script src="assets/js/main.js"></script>
+</body></html>
